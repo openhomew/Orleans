@@ -1,6 +1,6 @@
 [![Build Status](https://travis-ci.org/gilbitron/Ideal-Image-Slider.svg?branch=master)](https://travis-ci.org/gilbitron/Ideal-Image-Slider)
 
-# Skiplists
+# Orleans
 
 The aim behind the Ideal Image Slider is to create a slider which has just the right amount of features,
 with no bloat and be easy to extend so that more features can be added as "extensions". Here are the ideals
